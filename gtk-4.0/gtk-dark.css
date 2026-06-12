@@ -2705,8 +2705,9 @@ headerbar.default-decoration > windowhandle > box {
 }
 
 headerbar.default-decoration windowcontrols > button {
-  min-width: 16px;
-  min-height: 16px;
+  min-width: 32px;
+  min-height: 14px;
+  border-radius: 4px !important;
   margin: 0 4px;
   padding: 0;
 }
@@ -2898,27 +2899,27 @@ windowcontrols > button.minimize:backdrop:hover:not(.raised):not(.suggested-acti
 }
 
 windowcontrols > button.minimize:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque) > image {
-  background-color: #e7bb5c;
+  background-color: #6b5540;
 }
 
 windowcontrols > button.minimize:active:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque) > image {
-  background-color: mix(black,#e7bb5c,0.75);
+  background-color: #5a4432;
 }
 
 windowcontrols > button.maximize:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque) > image {
-  background-color: #b4c76e;
+  background-color: #a08060;
 }
 
 windowcontrols > button.maximize:active:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque) > image {
-  background-color: mix(black,#b4c76e,0.75);
+  background-color: #8a6e52;
 }
 
 windowcontrols > button.close:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque) > image {
-  background-color: #b53535;
+  background-color: #d4be98;
 }
 
 windowcontrols > button.close:active:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque) > image {
-  background-color: mix(black,#b53535,0.75);
+  background-color: #c4ae88;
 }
 
 windowcontrols {
